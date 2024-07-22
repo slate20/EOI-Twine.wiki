@@ -28,7 +28,7 @@ Predominantly inhabit the western continent, with their settlements spread acros
 #### Trow (Dark Elves): 
 Occupy the boreal forest region in the northwest, living in harmony with the dense, ancient woods.
 <br>
-###Eastern Continent:
+### Eastern Continent:
 
 #### Rohand (Humans): 
 Predominantly human kingdoms and empires, including the Agazan Empire and the Kingdom of Light.
