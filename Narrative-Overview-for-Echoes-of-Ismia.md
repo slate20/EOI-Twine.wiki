@@ -18,46 +18,38 @@ A secretive order dedicated to restoring the Heart and returning balance to Ismi
 A clandestine organization with more selfish and nefarious motives. They seek the pieces of the Heart to harness its power for their own gain, aiming to dominate Ismia and reshape it according to their dark vision. The Consortium's true goals are shrouded in mystery, but their influence is felt across the land.
 <br><br>
 ## A World of Diverse Cultures
+![Ismia Map_Small](https://github.com/user-attachments/assets/6907f4e2-28b9-4389-831c-02d7fb59e014)
+
 Ismia is a land rich in diversity, with various races and cultures populating its continents:
 
 ### Western Continent:
 
-#### Kobolds (Goblins): 
-Predominantly inhabit the western continent, with their settlements spread across the land.
+* **Kobolds (Goblins):** Predominantly inhabit the western continent, with their settlements spread across the land.
 
-#### Trow (Dark Elves): 
-Occupy the boreal forest region in the northwest, living in harmony with the dense, ancient woods.
-<br>
+* **Trow (Dark Elves):** Occupy the boreal forest region in the northwest, living in harmony with the dense, ancient woods.
+
 ### Eastern Continent:
 
-#### Rohand (Humans): 
-Predominantly human kingdoms and empires, including the Agazan Empire and the Kingdom of Light.
+* **Rohand (Humans):** Predominantly human kingdoms and empires, including the Agazan Empire and the Kingdom of Light.
 
-#### Uruk (Orcish): 
-Reside in the central mountain region, living a hybrid lifestyle reminiscent of mountain dwarves and communal orcish settlements.
+* **Uruk (Orcish):** Reside in the central mountain region, living in communal orcish settlements.
 
-#### Dirtshear (Humans): A secondary human race with a rich tribal history, practicing traditions rooted in their heritage.
+* **Dirtshear (Humans):** A secondary human race with a rich tribal history, practicing traditions rooted in their heritage.
 
-#### Dregmar League: 
-Inhabited by a distinct culture suited to the plains, savannah biomes, and hilly forests of the region, their lifestyle and society adapted to the diverse environment.
+* **Aelori (Reptillian:** A reptilian race culture adapted to the plains, savannah biomes, and hilly forests of the region, their lifestyle and society adapted to the diverse environment.
 
 
 ## Player's Journey
 Players begin their journey in the quaint coastal town of Bavenmore, nestled within the Agazan Empire. Here, they will embark on quests, engage in combat, and choose their path. Whether they join the Eternal Guardians, align with the Shadow Consortium, or forge their own way, players will uncover the secrets of the Heart of Ismia and determine the fate of the land.
 
 ### Key Locations
-#### Bavenmore:
-A peaceful coastal town where players start their adventure, known for its forests and the Salted Seagull Inn.
+* **Bavenmore:** A peaceful coastal town where players start their adventure, known for its forests and the Salted Seagull Inn.
 
-#### Mightvale:
-Home to the Mightvale Mercenaries Guild, where players can train as Swordsmen and undertake martial quests.
+* **Mightvale:** Home to the Mightvale Mercenaries Guild, where players can train as Swordsmen and undertake martial quests.
 
-#### Shadepond:
-A shadowy village in a dense forest, where players can train as Rogues and delve into the secrets of the Thieves' Den.
+* **Shadepond:** A shadowy village in a dense forest, where players can train as Rogues and delve into the secrets of the Thieves' Den.
 
-
-#### Flaken:
-A village renowned for its magical heritage, where players can train as Mages and explore the mysteries of the Arcane Academy.
+* **Flaken:** A village renowned for its magical heritage, where players can train as Mages and explore the mysteries of the Arcane Academy.
 
 
 ## Dynamic Storytelling
