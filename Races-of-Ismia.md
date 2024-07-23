@@ -2,6 +2,8 @@
 ![Ismia Cultures Map_new](https://github.com/user-attachments/assets/5c0bd8b3-5014-4489-8fe9-9ffbf71d7348)
 
 ## Kobolds (Goblins)
+![goblin](https://github.com/user-attachments/assets/0467860f-4dcf-41e9-9a0c-796015196c75)
+
 The Kobolds, known as Goblins by many, inhabit the vast western continent. Simple-minded and driven by basic instincts, they thrive on survival and brute strength. Their society is built on raiding and scavenging, often resorting to crude tactics and overwhelming numbers to achieve their goals. Despite their lack of sophistication, they have managed to carve out a significant presence in Ismia, driven by a deep-seated hostility towards the more advanced races of the east. Goblins are a common sight across the continents, often seen in scattered groups, causing trouble wherever they go.
 
 ## Trow (Dark Elves)
@@ -11,7 +13,7 @@ Residing in the boreal forests of the northwest, the Trow are a reclusive and en
 The Rohand are the predominant human race of the eastern continent, known for their resilience, adaptability, and diverse cultures. They form the backbone of the Agzan Empire and the Kingdom of Light, their societies flourishing through agriculture, trade, and innovation. The Rohand have a storied history of both cooperation and conflict with their neighbors, striving to maintain a balance of power in a tumultuous world.
 
 ## Uruk (Orcish)
-The Uruk are a proud and hardy race residing in the central mountain region of the eastern continent. Their society blends the communal aspects of orcish tradition with the industrious nature of mountain dwellers. Known for their strength, honor, and communal spirit, the Uruk maintain a delicate balance with their human and elven neighbors, often acting as mediators and warriors in times of conflict.
+The Uruk are a proud and hardy race residing in the central mountain region of the eastern continent. Their society blends the communal aspects of orcish tradition with the industrious nature of mountain dwellers. Positioned in the resource-rich mountains, the Uruk are renowned for their exceptional metalworks, producing finely crafted weapons, armor, and tools that are highly valued across Ismia.
 
 ## Anor (Tribal Humans)
 In the heart of the central continent lies Dirtshear, a region inhabited by the Anor tribes. These tribes are characterized by their deep connection to nature and their rich, vibrant traditions. Each tribe operates independently, with its own customs, leaders, and territories, often leading to a lack of any modern, unified government. The people of Dirtshear are known for their intricate ceremonies, profound respect for the natural world, and a lifestyle that is deeply intertwined with the land. Tribal conflicts and alliances shape their societal structure, making Dirtshear a diverse and dynamic region.
