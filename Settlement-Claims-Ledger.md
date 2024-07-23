@@ -21,20 +21,34 @@
 |-----------------|----------|---------|-------|
 | BavenCairn | Agzan Empire | Rohand | Forest |
 | Beargarses | Agzan Empire | Rohand | Tundra/Glacier Edge |
+| Castdater | Agzan Empire | Rohand | Savannah |
 | Claypond | Agzan Empire | Rohand | Forest Edge/Grassland |
+| Coldwellde | Agzan Empire | Rohand | Grassland |
 | Cragcoast | Agzan Empire | Uruk | Mountain/Hills |
 | Dewvaultva | Agzan Empire | Rohand | Grassland/Near-Coast |
 | Dirtshield | Agzan Empire | Rohand | Tundra/Riverside |
+| Dradowden | Agzan Empire | Uruk/Rohand | Plains |
+| Dramebandge | Agzan Empire | Rohand/Anor | Coastal/Grassland/Tropical Forest |
 | Eartht | Agzan Empire | Rohand | Forest |
 | Fearne | Agzan Empire | Rohand | Forest |
+| Ghostleholl | Agzan Empire | Rohand| Tropical/Grassland |
 | Grimegrose | Agzan Empire | Rohand | Forest |
-| Moovevill | Agzan Empire | Rohand | Tundra/Riverside |
+| Hearthall | Agzan Empire | Rohand | Plains |
+| Lavenkeep | Agzan Empire | Rohand/Anor | Coastal/Tropical Forest |
+| Madford | Agzan Empire | Rohand | Forest |
+| Moovevill | Agzan Empire | Uruk | Plains |
 | Mudwell | Agzan Empire | Rohand | Forest |
+| Oldwichpass | Agzan Empire | Rohand | Forest Clearing/Cliffside|
 | Pearldyard | Agzan Empire | Rohand | Forest Edge/Grassland |
+| Pondholde | Agzan Empire | Rohand | Plains |
+| Rorestme | Agzan Empire | Rohand | Plains/Hills |
+| Rustmorest | Agzan Empire | Rohand/Uruk | Grassland/Plains |
 | Shadow | Agzan Empire | Rohand | Taiga |
-| Shimberpeak | Agzan Empire | Uruk | Grassland/Hills/Near-Mountains |
+| Shadowme | Agzan Empire | Rohand | Coastal/Forest |
+| Shimberpeak | Agzan Empire | Uruk | Plains/Hills/Near-Mountains |
 | Shimhorn | Agzan Empire | Uruk/Rohand | Forest |
-| Shimhornzeg | Agzan Empire | Uruk | Grassland |
+| Shimhornzeg | Agzan Empire | Uruk | Plains |
+| Shroury | Agzan Empire | Rohand/Uruk | Forest |
 | Siredenwall | Agzan Empire | Rohand | Taiga/Tundra Edge |
 | Staglehold | Agzan Empire | Rohand | Forest Clearing |
 | Steamer| Agzan Empire | Rohand | Taiga/Tundra/Riverside |
@@ -42,4 +56,5 @@
 | Thorgulch | Agzan Empire | Rohand | Forest |
 | Westpoint | Agzan Empire | Rohand | Forest/Costal/Cliffside |
 | Whitdakecre | Agzan Empire | Rohand | Forest Edge/Grassland |
+| Wildwall | Agzan Empire | Rohand | Forest Edge/Tropic Edge/Near-Coast |
 | Winmose | Agzan Empire | Rohand | Forest Edge |
