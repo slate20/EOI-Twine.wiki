@@ -1,3 +1,6 @@
+
+![Ismia Cultures Map_new](https://github.com/user-attachments/assets/5c0bd8b3-5014-4489-8fe9-9ffbf71d7348)
+
 ## Kobolds (Goblins)
 The Kobolds, known as Goblins by many, inhabit the vast western continent. Simple-minded and driven by basic instincts, they thrive on survival and brute strength. Their society is built on raiding and scavenging, often resorting to crude tactics and overwhelming numbers to achieve their goals. Despite their lack of sophistication, they have managed to carve out a significant presence in Ismia, driven by a deep-seated hostility towards the more advanced races of the east. Goblins are a common sight across the continents, often seen in scattered groups, causing trouble wherever they go.
 
