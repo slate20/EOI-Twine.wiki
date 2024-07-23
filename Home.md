@@ -1,5 +1,5 @@
 # Introduction to Ismia
-Welcome to Ismia, a land of enchanting beauty and ancient mysteries. Once a unified realm, Ismia is now a patchwork of diverse kingdoms and empires, each with its own rich history and cultural heritage. From the verdant forests of the Agazan Empire to the rugged mountains of the Stio Empire, and the sunlit shores of the Kingdom of Light, Ismia is a world teeming with life, magic, and endless possibilities.
+Welcome to Ismia, a land of enchanting beauty and ancient mysteries. Once a unified realm, Ismia is now a patchwork of diverse kingdoms and empires, each with its own rich history and cultural heritage. From the verdant forests of the Agazan Empire to the rugged landscapes of the Stio Empire, and the sunlit shores of the Kingdom of Light, Ismia is a world teeming with life, magic, and endless possibilities.
 <br>
 
 ### The Sundering and the Ancient Civilization
