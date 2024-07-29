@@ -1,6 +1,5 @@
 ## Guide for Adding Quests in Echoes of Ismia
 
-
 This guide will walk you through the process of adding new quests to Echoes of Ismia. Each quest needs to be defined in the `$questDB` array and should have a dedicated .tw file in the "Quests" folder.
 
 ### Summary
