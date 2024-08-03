@@ -10,6 +10,7 @@
 | Mightvale | EOI | Agzan Empire | Rohand | Home of the Mightvale Mercenaries Guild |
 | Flaken | EOI | Agzan Empire | Rohand | Home of the Flaken Arcane Academy |
 | Shadepond | EOI | Agzan Empire | Rohand | Home of the Shadepond Thieves Den |
+| Petrum | MrJoshiba | Agzan Empire | Uruk | A mountainous settlement with an established community of engineers developing both mining tools and instruments of war |
 
 ***
 <br>
