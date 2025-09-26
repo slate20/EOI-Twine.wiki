@@ -33,7 +33,7 @@ Ismia is a land rich in diversity, with various races and cultures populating it
 
 * **Dirtshear (Humans):** A secondary human race with a rich tribal history, practicing traditions rooted in their heritage.
 
-* **Aelori (Reptillian:** A reptilian race culture adapted to the plains, savannah biomes, and hilly forests of the region, their lifestyle and society adapted to the diverse environment.
+* **Aelori (Reptillian):** A reptilian race culture adapted to the plains, savannah biomes, and hilly forests of the region, their lifestyle and society adapted to the diverse environment.
 
 
 ## Player's Journey
